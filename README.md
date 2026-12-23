@@ -82,6 +82,8 @@ Open tabs in the window that aren't pinned show up under **Today**.
     for just this space.
   - **Grain**: how much film-grain texture sits over the gradient, from none to double.
 
+  <img src="theme-chooser.png" alt="The theme menu: palette swatches, Auto/Light/Dark, and a grain slider" width="363">
+
   Colors cross-fade when you switch spaces.
 - **Snowfall** is an icy blue palette with falling snow. Nearer flakes are bigger and
   faster, and they drift out of the way of your pointer. The snow only animates while
