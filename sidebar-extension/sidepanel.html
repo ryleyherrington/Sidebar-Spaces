@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sidebar</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <div class="mesh" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <canvas class="snow" aria-hidden="true"></canvas>
+    <header class="top">
+      <label class="search-wrap">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14z" />
+          <path d="M20 20l-4-4" />
+        </svg>
+        <input id="search" type="search" placeholder="Search pinned and open tabs" autocomplete="off" spellcheck="false" />
+      </label>
+    </header>
+    <main id="content"></main>
+    <footer class="bottom">
+      <nav class="spaces" id="spaces" aria-label="Spaces"></nav>
+    </footer>
+    <script src="emoji-data.js"></script>
+    <script src="sidepanel.js"></script>
+  </body>
+</html>
