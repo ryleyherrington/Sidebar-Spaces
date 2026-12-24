@@ -4,6 +4,12 @@ An Arc-style sidebar for Chrome: spaces, folders, pinned tabs, a "Today" list of
 everything else, and split view.
 
 <p>
+  <img src="demo.webp" alt="Demo: previewing palettes in the theme menu, switching to light, pinning a tab to another space from its right-click menu, changing a folder's icon, and switching spaces" width="380">
+</p>
+
+<sub>A 24-second tour, recorded from the test page (<a href="demo.mp4">sharper MP4</a>).</sub>
+
+<p>
   <img src="Screenshot.png" alt="Sidebar Spaces next to Google Calendar in Chrome" height="520">
   <img src="SnowTheme.png" alt="The Snowfall palette with falling snow" height="520">
 </p>
@@ -162,5 +168,12 @@ that keeps both tabs in one window. Extensions can't control it, but it works al
   ```
   Then open http://127.0.0.1:8765/dev/index.html (add `?long` for long-name test rows).
   The site icons on that page come from Google's public favicon service.
+- `dev/demo/` records the demo at the top of this page from the test page, using your
+  installed Chrome. With `python3 dev/serve.py` running:
+  ```bash
+  cd dev && npm install && npm run demo
+  ```
+  It needs ffmpeg and Pillow, and writes `demo.mp4` and `demo.webp`. Edit the steps in
+  `dev/demo/record.mjs` to change what it shows.
 - `tools/emoji/` rebuilds `sidebar-extension/emoji-data.js` (the emoji picker's list) from
   Node's and Python's Unicode data. See the comment at the top of `build.py`.

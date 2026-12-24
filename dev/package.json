@@ -1,0 +1,12 @@
+{
+  "name": "sidebar-spaces-dev",
+  "private": true,
+  "description": "Development helpers for Sidebar Spaces (not part of the extension).",
+  "type": "module",
+  "scripts": {
+    "demo": "node demo/record.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

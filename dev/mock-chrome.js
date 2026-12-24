@@ -67,7 +67,7 @@
   // What the panel would have saved: Personal open in Snowfall, a few folders shut.
   const initialLocal = {
     activeSpaceId: personal.id,
-    themes: { [personal.id]: 8 },
+    themes: { [personal.id]: 8, [work.id]: 6 }, // Snowfall, Dusk
     collapsed: { [streaming.id]: true, [social.id]: true, [apps.id]: true },
   };
 
